@@ -1,0 +1,3330 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-06-24T14:34:36.138Z",
+  "contributor": {
+    "username": "Shurtu-gal",
+    "profile_url": "https://github.com/Shurtu-gal",
+    "name": "Ashish Padhy",
+    "email": "ashishpadhy1729@gmail.com",
+    "bio": "Backend & Infra Developer | OSS @ AsyncAPI | Ex-Apideck, Oracle Intern | Physics + Quantum Hardware nerd",
+    "location": "Koraput, Odisha",
+    "website": "ashishpadhy.live",
+    "twitter": "Shurtu_Gal"
+  },
+  "contributions": [
+    {
+      "repo": "asyncapi/spec",
+      "pr_number": 1055,
+      "pr_title": "chore(ci): change pages to markdown",
+      "pr_url": "https://github.com/asyncapi/spec/pull/1055",
+      "pr_body": "See https://github.com/asyncapi/website/pull/2938",
+      "merged_at": "2024-06-13T14:28:02Z",
+      "language": "JavaScript",
+      "repo_stars": 5220,
+      "repo_description": "The AsyncAPI specification allows you to create machine-readable definitions of your asynchronous APIs.",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        },
+        {
+          "login": "fmvilas",
+          "avatar_url": "https://avatars.githubusercontent.com/u/242119?u=054944191c2b414228896f7a8b2a20a86a4833da&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/generator",
+      "pr_number": 1210,
+      "pr_title": "chore(ci): change pages to markdown",
+      "pr_url": "https://github.com/asyncapi/generator/pull/1210",
+      "pr_body": "**Description**\r\n\r\n- See https://github.com/asyncapi/website/pull/2938",
+      "merged_at": "2024-05-27T14:24:32Z",
+      "language": "JavaScript",
+      "repo_stars": 1063,
+      "repo_description": "Use your AsyncAPI definition to generate literally anything. Markdown documentation, Node.js code, HTML documentation, anything!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 4,
+      "deletions": 4,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 4640,
+      "pr_title": "chore(blog): publish postmortem on recent security breach",
+      "pr_url": "https://github.com/asyncapi/website/pull/4640",
+      "pr_body": "**Description**\r\n\r\n- Postmortem on recent attack.\r\n- \r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n## Summary by CodeRabbit\n\n* **Documentation**\n  * Published a detailed postmortem for the Shai‑Hulud security incident covering timeline, impact, organizational response, remediation and next steps, technical attack‑chain analysis, affected parties, lessons learned, contact information, illustrative artifacts (representative malicious snippet), images, and external references to aid understanding.\n\n<sub>✏️ Tip: You can customize this high-level summary in your review settings.</sub>\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2025-11-26T08:48:37Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 104,
+      "deletions": 0,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        },
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 3917,
+      "pr_title": "ci: fix automerge for humans",
+      "pr_url": "https://github.com/asyncapi/website/pull/3917",
+      "pr_body": "Update automerge file.\r\n\r\nSuccessful run: https://github.com/Shurtu-gal/action-test-bed/actions/runs/13926437541/job/38972102113?pr=4\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **Bug Fixes**\n  - Enhanced automation alerts now provide clear, actionable messages when critical commit details are missing, ensuring that users receive timely notifications and guidance during workflow execution.\n  \n- **New Features**\n  - Improved commit processing reliably aggregates and displays contributor information, enabling accurate co-author recognition and seamless reporting of collaborative contributions, thereby enhancing overall workflow reliability and user satisfaction.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2025-03-18T16:01:46Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge",
+        "autoupdate"
+      ],
+      "additions": 23,
+      "deletions": 17,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 3662,
+      "pr_title": "ci: testing of automerge changes",
+      "pr_url": "https://github.com/asyncapi/website/pull/3662",
+      "pr_body": "**Description**\r\n\r\n- This is for testing the changes at https://github.com/asyncapi/.github/pull/327\r\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n- **New Features**\n  - Updated the automerging process to generate commit messages with precise co-author attribution, ensuring all contributors receive clear recognition.\n  - Improved merge conditions now prevent unintended merges from draft pull requests and automated submissions.\n\n- **Bug Fixes**\n  - Robust error handling now guarantees reliable merging by ensuring the process completes only when valid commit data is present.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2025-02-10T17:01:41Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge",
+        "autoupdate"
+      ],
+      "additions": 60,
+      "deletions": 21,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2493,
+      "pr_title": "test: add tests for netlify functions",
+      "pr_url": "https://github.com/asyncapi/website/pull/2493",
+      "pr_body": "**Description**\r\n\r\n- Added tests for netlify edge functions.\r\n- Workflow added to verify the tests. Sample run can be found [here](https://github.com/ash17290/website/actions/workflows/netlify-edge-functions-test.yml)\r\n\r\n**Related issue(s)**\r\nFixes #842 \r\n",
+      "merged_at": "2024-09-13T10:06:47Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 248,
+      "deletions": 5,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "smoya",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1083296?u=1500b30ae305a634afb868c7aace47c75c01cff8&v=4"
+        },
+        {
+          "login": "anshgoyalevil",
+          "avatar_url": "https://avatars.githubusercontent.com/u/94157520?u=d30b1b245e3617e6594297eabade65c125e045a1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2876,
+      "pr_title": "chore(migrate): migrate tools pages",
+      "pr_url": "https://github.com/asyncapi/website/pull/2876",
+      "pr_body": "**Description**\r\n\r\n- Migrates tools pages to TS.\r\n\r\n**Related issue(s)**\r\n#2636",
+      "merged_at": "2024-04-27T04:33:06Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1087,
+      "deletions": 42,
+      "files_changed": 18,
+      "reviewers": [
+        {
+          "login": "anshgoyalevil",
+          "avatar_url": "https://avatars.githubusercontent.com/u/94157520?u=d30b1b245e3617e6594297eabade65c125e045a1&v=4"
+        },
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2832,
+      "pr_title": "chore(migrate): migrate docs layout",
+      "pr_url": "https://github.com/asyncapi/website/pull/2832",
+      "pr_body": "**Description**\r\n\r\n- Migrates Docs Layout to TS.\r\n\r\n**Related issue(s)**\r\n#2636",
+      "merged_at": "2024-04-02T08:20:02Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 258,
+      "deletions": 24,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2743,
+      "pr_title": "feat: migrate layout and campaigns",
+      "pr_url": "https://github.com/asyncapi/website/pull/2743",
+      "merged_at": "2024-03-28T14:50:23Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1021,
+      "deletions": 126,
+      "files_changed": 23,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2799,
+      "pr_title": "feat: migrate leftover components",
+      "pr_url": "https://github.com/asyncapi/website/pull/2799",
+      "pr_body": "**Description**\r\n\r\nMigrates the following components:\r\n- [x] CaseStudyCard\r\n- [ ] CaseTOC ( depends on helper folder )\r\n- [x] ClickableLogo\r\n- [x] DemoAnimation\r\n- [x] Feedback\r\n- [x] Calendar\r\n- [x] MacWindow\r\n- [x] AsyncAPILogo\r\n\r\n**Related issue(s)**\r\n#2636 ",
+      "merged_at": "2024-03-23T06:05:07Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 755,
+      "deletions": 7,
+      "files_changed": 11,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2752,
+      "pr_title": "feat: migrate algolia search",
+      "pr_url": "https://github.com/asyncapi/website/pull/2752",
+      "pr_body": "**Description**\r\n\r\n- Migrates the `AlgoliaSearch` component.\r\n\r\n**Related issue(s)**\r\n#2636 ",
+      "merged_at": "2024-03-09T18:02:54Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 390,
+      "deletions": 6,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2672,
+      "pr_title": "feat: migrate buttons folder",
+      "pr_url": "https://github.com/asyncapi/website/pull/2672",
+      "pr_body": "**Description**\r\n\r\n- Migration of Buttons folder to TS.\r\n\r\n**Related issue(s)**\r\n#2636 ",
+      "merged_at": "2024-02-29T13:55:07Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2437,
+      "deletions": 2,
+      "files_changed": 79,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2699,
+      "pr_title": "chore: update test script in package.json",
+      "pr_url": "https://github.com/asyncapi/website/pull/2699",
+      "pr_body": "### Description\r\n\r\nChanged the test script in `package.json` to not run the tests in the `nodejs` test workflow.",
+      "merged_at": "2024-02-27T13:57:11Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 2490,
+      "pr_title": "chore: fix broken links to examples",
+      "pr_url": "https://github.com/asyncapi/website/pull/2490",
+      "pr_body": "**Description**\r\n\r\n- Fixes some broken links which changed on v3.0.0 release of spec.\r\n\r\n**Related issue(s)**\r\nFixes #2489",
+      "merged_at": "2023-12-21T20:45:00Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [],
+      "additions": 3,
+      "deletions": 3,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 1673,
+      "pr_title": "feat: add table of contents in case study",
+      "pr_url": "https://github.com/asyncapi/website/pull/1673",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- Refactored case study page's code to decrease code repetition.\r\n- Added dynamic table of contents.\r\n\r\n\r\n**Related issue(s)**\r\nFixes #1502 #1505",
+      "merged_at": "2023-12-20T14:04:35Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 433,
+      "deletions": 246,
+      "files_changed": 6,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        },
+        {
+          "login": "Mayaleeeee",
+          "avatar_url": "https://avatars.githubusercontent.com/u/105395613?u=31d4fe20bbcc280dfb2e16fec1498801ff5ccd20&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/website",
+      "pr_number": 1657,
+      "pr_title": "fix: scroll-to-top button",
+      "pr_url": "https://github.com/asyncapi/website/pull/1657",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n * I have changed the z-index for MobileNavMenu and Scroll-to-top button.\r\n * Also I have disabled scrolling when Mobile Nav Menu is open.\r\n\r\n**Related issue(s)**\r\nFixes #1645 \r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2023-12-07T19:13:17Z",
+      "language": "TypeScript",
+      "repo_stars": 706,
+      "repo_description": "AsyncAPI specification website",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 3,
+      "deletions": 4,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "akshatnema",
+          "avatar_url": "https://avatars.githubusercontent.com/u/76521428?u=7f7a06757780d4549952ea2add69e1708c8e21e1&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1949,
+      "pr_title": "fix: alpine assets uploading",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1949",
+      "pr_body": "**Description**\r\n\r\n- Successful run: https://github.com/asyncapi-actions-test/cli/actions/runs/20705285299\r\n\r\n**Related issue(s)**\r\nFixes #1681 \r\nFixes #1892 \r\nFixes #1881",
+      "merged_at": "2026-01-05T05:58:30Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 20,
+      "deletions": 6,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1947,
+      "pr_title": "fix: release pipeline",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1947",
+      "pr_body": "**Description**\r\n\r\n- https://github.com/asyncapi-actions-test/cli/blob/master/TESTLOG.md\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-01-03T01:56:50Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 19,
+      "deletions": 3,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1558,
+      "pr_title": "fix: trigger release due from #1557",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1558",
+      "pr_body": "**Description**\r\n\r\nDue to #1557 getting merged with a capitalised `Fix` no release was triggered.\r\n\r\n**Related issue(s)**\r\n\r\nRelated #1546 ",
+      "merged_at": "2024-10-24T12:54:15Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "hacktoberfest-accepted"
+      ],
+      "additions": 0,
+      "deletions": 0,
+      "files_changed": 0,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1935,
+      "pr_title": "fix: attempt at release",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1935",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-12-19T05:26:19Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 4,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1934,
+      "pr_title": "fix: attempt at release",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1934",
+      "pr_body": "**Description**\r\n\r\n- Grasping at straws here. Nearly all combinations of possible solutions on internet have been tried now. \r\n- Found one more so giving that a try as well. https://github.com/actions/setup-node/issues/1440#issuecomment-3670318504\r\n\r\n**Related issue(s)**\r\nMaybe partially #1929 ",
+      "merged_at": "2025-12-19T04:57:19Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 5,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1926,
+      "pr_title": "fix: release pipeline",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1926",
+      "pr_body": "**Description**\r\n\r\n- Release pipeline.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-12-15T10:59:49Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 3,
+      "deletions": 4,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1925,
+      "pr_title": "fix: update changeset action and cli",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1925",
+      "pr_body": "**Description**\r\n\r\n- Release workflow still doesn't work. Trusted publishing is setup correctly.\r\n- PR to check if updating changesets version fixes it.\r\n\r\n**Related issue(s)**\r\n",
+      "merged_at": "2025-12-15T10:01:12Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 2,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1920,
+      "pr_title": "feat: new release pipeline with trusted publishing",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1920",
+      "pr_body": "**Description**\r\n\r\n- Dependency on next.js removed. We now use next.js bundled with Studio.\r\n- Release pipeline fixed according to https://github.com/asyncapi/community/issues/2175\r\n- React2Shell vulnerabilty fixed as well due to Studio using 14.2.35 version.\r\n\r\n**Breaking changes**\r\n- Node 24 and npm 11 must have (Ref: https://github.com/asyncapi/community/issues/2175)\r\n\r\nCredits: Work and commits taken from #1902 (by @Kartikayy007)\r\n\r\n**Related issue(s)**\r\nFixes #1864\r\nRelated to #1752 ",
+      "merged_at": "2025-12-12T17:21:00Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 8341,
+      "deletions": 4766,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1923,
+      "pr_title": "fix: remove lefthook",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1923",
+      "pr_body": "**Description**\r\n\r\n- Remove Lefthook. It hampers productivity due to tests taking too long, leading to disabling of the same.\r\n- Also creates multitudes of CI problems. Example: https://github.com/asyncapi/cli/actions/runs/20174523790/job/57920469719#step:9:43\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-12-12T18:04:29Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 42,
+      "deletions": 235,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1909,
+      "pr_title": "ci: attempt at hardening security issue",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1909",
+      "pr_body": "**Description**\r\n\r\n- Remove bash injection points.\r\n- Unsecured context in `auto-changeset.yml`\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-11-25T12:00:54Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 26,
+      "deletions": 253,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1889,
+      "pr_title": "fix: update redoc",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1889",
+      "pr_body": "**Description**\r\n\r\n- Problem arises from this redoc issue: https://github.com/AungMyoKyaw/redoc-express/issues/5\r\n\r\n**Related issue(s)**\r\nFixes #1888",
+      "merged_at": "2025-11-03T09:29:08Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 16,
+      "deletions": 3,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1866,
+      "pr_title": "ci: change domain type to PRIMARY in app.yaml",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1866",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-18T01:49:12Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1863,
+      "pr_title": "ci: change domain configuration format in app.yaml to latest in digitalocean",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1863",
+      "pr_body": "**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-16T10:22:19Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 3,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1862,
+      "pr_title": "ci: ingress rules and alert configuration",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1862",
+      "pr_body": "**Description**\r\n\r\n- Digitalocean has changed the app-spec structure leading to failing deploy.\r\n<img width=\"1980\" height=\"756\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a75d9d88-b3ed-4745-911d-2a5ac83f83d3\" />\r\n\r\n- Tried the change locally:\r\n<img width=\"2976\" height=\"554\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ae7ab055-ba3b-4691-aa57-1ca8bbe251b1\" />\r\n\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-14T06:43:27Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1861,
+      "pr_title": "ci: add checkout step",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1861",
+      "pr_body": "\r\n\r\n**Description**\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-14T04:32:23Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 3,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1860,
+      "pr_title": "ci: simplify caching configuration in release workflow",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1860",
+      "pr_body": "**Description**\r\n\r\n- Turns out GitHub caching doesnot work well with buildkit. https://github.com/moby/buildkit/issues/2804\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-14T03:11:43Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 9,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1859,
+      "pr_title": "chore: update DigitalOcean action to use deploy version",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1859",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-13T17:20:45Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1857,
+      "pr_title": "fix: server-api deploy",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1857",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- Server API deploy was not working automatically due to digitalocean changes\r\n- Generator was being installed with each call.\r\n\r\n**Related issue(s)**\r\nFixes #1790",
+      "merged_at": "2025-09-13T15:49:43Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 336,
+      "deletions": 11,
+      "files_changed": 13,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1846,
+      "pr_title": "ci: update label check to meet api spec",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1846",
+      "pr_body": "**Description**\r\n\r\n- Turns out PR labels cannot be filtered normally.\r\n- https://docs.github.com/en/actions/reference/workflows-and-actions/expressions#example-using-an-object-filter",
+      "merged_at": "2025-09-09T06:13:27Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1838,
+      "pr_title": "fix: get server-api release ready",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1838",
+      "pr_body": "**Description**\r\n\r\n- Release of server-api would be done to Docker and Digital Ocean.\r\n\r\n**TODO**\r\n\r\n- [x] Docker Release\r\n- [x] README Update\r\n- [x] Tests Addition\r\n- [ ] DIGITALOCEAN_ACCESS_TOKEN addition by @derberg \r\n\r\n**Related issue(s)**\r\nResolves #1794 ",
+      "merged_at": "2025-08-28T03:16:00Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "bounty"
+      ],
+      "additions": 8611,
+      "deletions": 293,
+      "files_changed": 32,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1825,
+      "pr_title": "feat: refactor CLI to be service based and initial migration of server-api",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1825",
+      "pr_body": "**Description**\r\n\r\n- Refactored CLI to be service based. Especially validation and generate due to shared tasks between API and itself.\r\n- Added a `start api` command which is working perfectly fine, hence can still be used till I make another PR regarding its release process etc.\r\n\r\n**Related issue(s)**\r\nFixes #1793 \r\nPartial #1794",
+      "merged_at": "2025-08-19T05:52:59Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 6974,
+      "deletions": 3212,
+      "files_changed": 132,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1766,
+      "pr_title": "ci: add break to switch statements",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1766",
+      "pr_body": "**Description**\r\n\r\n- Me being dumb didn't add break statement to switch 😆 \r\n\r\n**Related issue(s)**\r\nRelated to #1652 ",
+      "merged_at": "2025-04-09T10:46:13Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 4,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1653,
+      "pr_title": "ci: add changeset automation",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1653",
+      "pr_body": "**Description**\r\n\r\nThis pull request introduces an automated workflow for generating changesets for pull requests. The most important changes include the addition of a new GitHub Actions workflow and utility functions to handle changeset generation and commenting on pull requests.\r\n\r\n### Changeset Automation Workflow:\r\n\r\n* [`.github/workflows/auto-changeset.yml`](diffhunk://#diff-ff8bc9ad708f80ded673a997bad71c3771c8c1c1d0fc313cdf72d9c31e120e08R1-R79): Added a new workflow to automate changeset generation for pull requests with specific titles. This workflow runs on various pull request events and includes steps for checking out the repository, installing dependencies, generating changeset contents, creating and committing the changeset file, pushing the changeset file, and commenting on the pull request.\r\n\r\n### Utility Functions for Changeset Generation:\r\n\r\n* `.github/workflows/changeset-utils/index.js`: Added utility functions to:\r\n  * Filter and format commits from a pull request.\r\n  * Identify released packages by analyzing modified files.\r\n  * Generate release notes from commit messages.\r\n  * Create changeset contents based on the pull request title and release notes.\r\n  * Comment on the pull request with the generated changeset, updating the comment if it already exists.\r\n\r\nWorkflows and proof: https://github.com/Shurtu-gal/action-test-bed/pull/8\r\n\r\n**Related issue(s)**\r\nFixes #1652 ",
+      "merged_at": "2025-04-09T07:39:13Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge",
+        "area/ci-cd",
+        "bounty"
+      ],
+      "additions": 226,
+      "deletions": 0,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1758,
+      "pr_title": "feat: fix action testing",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1758",
+      "pr_body": "**Description**\r\n\r\n- Now action testing utilizes the local CLI to test out stuff instead of installing it.\r\n\r\n**Related issue(s)**\r\nRelease not working\r\n\r\nResolves #1757, #1750, #1747",
+      "merged_at": "2025-04-05T02:22:07Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 37,
+      "deletions": 6,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1719,
+      "pr_title": "fix: studio command not working",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1719",
+      "pr_body": "**Description**\r\n\r\n- Studio was not working as there was no `next.config.js` packaged in the build. Now it has been added leading to requirement of a manual bump.\r\n\r\n**Related issue(s)**\r\nFixes #1718 ",
+      "merged_at": "2025-03-13T09:52:30Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 17,
+      "deletions": 5,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1695,
+      "pr_title": "feat: use next.js version of studio",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1695",
+      "pr_body": "**Description**\r\n\r\n- Use latest version of studio.\r\n\r\n**Related issue(s)**\r\nRelated to #1627 \r\nhttps://github.com/asyncapi/studio/pull/1167#issuecomment-2703186598",
+      "merged_at": "2025-03-10T12:45:08Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1482,
+      "deletions": 3605,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1644,
+      "pr_title": "chore: add github action to web docs",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1644",
+      "pr_body": "**Description**\r\n\r\n- This is to add action docs to website as only root README is visible at marketplace.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-01-24T16:03:50Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 244,
+      "deletions": 235,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1639,
+      "pr_title": "fix: deprecate --file and add release",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1639",
+      "pr_body": "**Related issue(s)**\r\nSee PR #1638 ",
+      "merged_at": "2025-01-21T17:37:07Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 18,
+      "deletions": 6,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1605,
+      "pr_title": "fix: prepare action for release",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1605",
+      "pr_body": "Changing name of the action as apparently name should be unique.\r\n\r\n![image](https://github.com/user-attachments/assets/88602a9b-f0eb-48b2-b002-3697f6ca2d23)\r\n",
+      "merged_at": "2024-12-26T04:32:37Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [],
+      "additions": 7,
+      "deletions": 2,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1594,
+      "pr_title": "fix: docker and release pipeline",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1594",
+      "pr_body": "**Description**\r\n\r\n- Fixes the docker and npm release pipelines\r\n\r\n**Related issue(s)**\r\nResolves #1600 ",
+      "merged_at": "2024-12-20T15:30:46Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 68,
+      "deletions": 16,
+      "files_changed": 8,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1591,
+      "pr_title": "chore: test changesets release",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1591",
+      "pr_body": "**Description**\r\n\r\n- This PR is for testing if changesets release is working properly. #1590 \r\n\r\n**Related issue(s)**\r\nhttps://github.com/asyncapi/github-action-for-cli/issues/396",
+      "merged_at": "2024-12-13T17:35:23Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 5,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1565,
+      "pr_title": "fix: update action.yml",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1565",
+      "pr_body": "**Description**\r\n\r\n- Update action.yml for release of action purpose.",
+      "merged_at": "2024-11-06T13:15:20Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 6,
+      "deletions": 6,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1550,
+      "pr_title": "chore: update package-lock.json version",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1550",
+      "pr_body": "**Description**\r\n\r\n- Update lock-file version for making release work.",
+      "merged_at": "2024-10-20T14:48:48Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released"
+      ],
+      "additions": 2719,
+      "deletions": 18772,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1542,
+      "pr_title": "fix: add package-lock.json",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1542",
+      "pr_body": "**Description**\r\n\r\n- Add package-lock.json back as it was deleted in https://github.com/asyncapi/cli/commit/c05a27bb7a86e1d374f45a645d4aad7601f2718e",
+      "merged_at": "2024-10-06T11:11:12Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 42697,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 576,
+      "pr_title": "feat: add php support for models generation",
+      "pr_url": "https://github.com/asyncapi/cli/pull/576",
+      "pr_body": "**Description**\r\n\r\n- add php model generation support to cli in accordance to modelina\r\n\r\n**Related issue(s)**\r\nFixes #572 ",
+      "merged_at": "2023-05-23T14:21:46Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 41,
+      "deletions": 6,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "jonaslagoni",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13396189?u=666b4fff678bbc64a0ac110b484fa0b4970aed02&v=4"
+        },
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 823,
+      "pr_title": "fix: switch from jest to mocha",
+      "pr_url": "https://github.com/asyncapi/cli/pull/823",
+      "pr_body": "**Description**\r\n\r\n- Switch from jest to mocha for better accuracy of coverage as per [discussion](https://github.com/orgs/asyncapi/discussions/864)\r\n- Current coverage :-\r\n![image](https://github.com/asyncapi/cli/assets/100484401/c0139982-9cf7-4795-9694-3e7569e3ada5)\r\n\r\n**Related issue(s)**\r\n#599 ",
+      "merged_at": "2023-10-02T05:17:02Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 1348,
+      "deletions": 1805,
+      "files_changed": 17,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 847,
+      "pr_title": "feat: add chocolatey support",
+      "pr_url": "https://github.com/asyncapi/cli/pull/847",
+      "pr_body": "**Description**\r\n\r\n- Adds chocolatey support\r\n\r\n**Related issue(s)**\r\n#599 \r\n#304 ",
+      "merged_at": "2023-11-07T12:43:57Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released"
+      ],
+      "additions": 377,
+      "deletions": 1,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        },
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1435,
+      "pr_title": "chore(ci): change pages to markdown",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1435",
+      "pr_body": "See https://github.com/asyncapi/website/pull/2938",
+      "merged_at": "2024-05-20T14:39:53Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 3,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1398,
+      "pr_title": "chore: apply design system to `new` and `convert` command",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1398",
+      "pr_body": "**Description**\r\n\r\n- This PR aims to implement the new design system for the `new` command.\r\n\r\n**Proof of work**\r\n![image](https://github.com/asyncapi/cli/assets/100484401/6a177471-5f62-4847-8f00-ef5778a41188)\r\n![image](https://github.com/asyncapi/cli/assets/100484401/bf5aaded-e105-4e8c-9ed5-e7a649f86ef6)\r\n![image](https://github.com/asyncapi/cli/assets/100484401/33c019b0-8e8b-43d9-9d91-1b847b76d45b)\r\n\r\n\r\n**Related issue(s)**\r\nFixes #1379\r\nFixes #1381\r\nFixes #1385",
+      "merged_at": "2024-05-03T07:48:07Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 91,
+      "deletions": 35,
+      "files_changed": 9,
+      "reviewers": [
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        },
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1302,
+      "pr_title": "chore(design): implement design system for generate command",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1302",
+      "pr_body": "**Description**\r\n\r\n- An initial prototype of how to bring the envisioned [design](https://www.figma.com/file/9yt0aJh7cVoJHxXzDDb2lt/CLI-UI%2FUX-Project?type=design&node-id=196%3A1707&mode=design&t=F20O6G1iPV3egSCe-1) to reality.\r\n- Implement design system in generate command.\r\n\r\n**Related issue(s)**\r\nSee #1214 ",
+      "merged_at": "2024-04-20T09:51:38Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 243,
+      "deletions": 50,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        },
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1273,
+      "pr_title": "ci: skip trying to push an already pushed version",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1273",
+      "pr_body": "**Description**\r\n\r\nCheck if the version to be pushed has already been pushed to the remote.\r\n\r\n**Related issue(s)**\r\nhttps://asyncapi.slack.com/archives/CQVJXFNQL/p1710432214064749?thread_ts=1710238071.506779&cid=CQVJXFNQL\r\n\r\n**Examples**\r\n- [If a package is not pushed it will build normally](https://github.com/ash17290/cli/actions/runs/8287047957/job/22678466474)\r\n- [Else will skip everything](https://github.com/ash17290/cli/actions/runs/8287051904/job/22678478986)\r\n",
+      "merged_at": "2024-03-15T04:42:03Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 25,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1070,
+      "pr_title": "chore: remove apostrophes from version in `release-chocolatey`",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1070",
+      "pr_body": "**Description**\r\n\r\n- Removes apostrophes from the version in `release-chocolatey` as seen in #1069 \r\n\r\n**Related issue(s)**\r\nFixes #1069 ",
+      "merged_at": "2024-01-13T07:27:02Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 1048,
+      "pr_title": "chore: update chocolatey packaging info and workflows",
+      "pr_url": "https://github.com/asyncapi/cli/pull/1048",
+      "pr_body": "**Description**\r\n\r\n- Make some changes to get the package approved as requested by the reviewer [here](https://community.chocolatey.org/packages/asyncapi-cli/1.58.9#flcdrg-reviewer-on-10-dec-2023-102632-0000)\r\n- Added checksum as was requested there.\r\n\r\n**Related issue(s)**\r\n#599 ",
+      "merged_at": "2024-01-08T12:16:41Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 38,
+      "deletions": 237,
+      "files_changed": 6,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/cli",
+      "pr_number": 712,
+      "pr_title": "test: change folder structure",
+      "pr_url": "https://github.com/asyncapi/cli/pull/712",
+      "pr_body": "**Description**\r\n\r\n- I have made this PR considering that I also have to add unit and integration tests.\r\n- Before, as there were only functionality tests, I put them in the functionality folder.\r\n- These refactoring will help in adding new tests under other categories.\r\n\r\n**Related issue(s)**\r\n#599 ",
+      "merged_at": "2023-09-12T08:01:23Z",
+      "language": "TypeScript",
+      "repo_stars": 268,
+      "repo_description": "CLI to work with your AsyncAPI files. You can validate them and in the future use a generator and even bootstrap a new file. Contributions are welcomed!",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 171,
+      "deletions": 152,
+      "files_changed": 41,
+      "reviewers": [
+        {
+          "login": "Souvikns",
+          "avatar_url": "https://avatars.githubusercontent.com/u/41781438?u=0196852f63ffe3eb22fc2cd82791e114fba17420&v=4"
+        },
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/asyncapi-react",
+      "pr_number": 1181,
+      "pr_title": "ci: pilot new bump version",
+      "pr_url": "https://github.com/asyncapi/asyncapi-react/pull/1181",
+      "pr_body": "**Description**\r\n\r\n- Support for mono-repos have been rolled out with https://github.com/derberg/npm-dependency-manager-for-your-github-org/pull/17.\r\n- Piloting the new version in this repo.\r\n",
+      "merged_at": "2025-11-05T12:21:25Z",
+      "language": "TypeScript",
+      "repo_stars": 237,
+      "repo_description": "React component for rendering documentation from your specification in real-time in the browser. It also provides a WebComponent and bundle for Angular and Vue",
+      "labels": [
+        "released",
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 2,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "fmvilas",
+          "avatar_url": "https://avatars.githubusercontent.com/u/242119?u=054944191c2b414228896f7a8b2a20a86a4833da&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/saunter",
+      "pr_number": 239,
+      "pr_title": "chore: update License",
+      "pr_url": "https://github.com/asyncapi/saunter/pull/239",
+      "pr_body": "## Description\r\n\r\nThis is to remove duplicate License or update the license to Apache 2.0.\r\nMore info can be found in https://github.com/asyncapi/.github/issues/357\r\n",
+      "merged_at": "2025-10-10T12:42:52Z",
+      "language": "C#",
+      "repo_stars": 227,
+      "repo_description": "Saunter is a code-first AsyncAPI documentation generator for dotnet.",
+      "labels": [],
+      "additions": 201,
+      "deletions": 9,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "yurvon-screamo",
+          "avatar_url": "https://avatars.githubusercontent.com/u/109030262?u=7f51e67c77f0938fa4196febfc09013b8ec48f24&v=4"
+        }
+      ],
+      "merged_by": "yurvon-screamo",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1238,
+      "pr_title": "ci: fix release pipeline",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1238",
+      "pr_body": "**Description**\r\n\r\n- Add repository URL to match provenance. https://github.com/asyncapi/studio/actions/runs/20165556791/job/57887966554#step:9:1154\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-12-12T12:28:02Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [],
+      "additions": 5,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1220,
+      "pr_title": "feat: mitigate react2shell and add choice of generator version",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1220",
+      "pr_body": "**Description**\r\n\r\n- Currently CLI uses two versions: 1.17 and 2.8.3 for backwards compatibility. \r\n- So different templates use different generator versions.\r\n- Upgrade next.js to 14.2.35.\r\n\r\n**Related issue(s)**\r\n\r\nFixes #1192, #1144",
+      "merged_at": "2025-12-12T11:32:15Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 43,
+      "deletions": 13,
+      "files_changed": 6,
+      "reviewers": [
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1200,
+      "pr_title": "fix: revert \"feat: add analytics\" (#1188)",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1200",
+      "pr_body": "Reverts asyncapi/studio#1188\r\n\r\nFixes #1199 ",
+      "merged_at": "2025-05-28T07:22:24Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [],
+      "additions": 42,
+      "deletions": 274,
+      "files_changed": 14,
+      "reviewers": [
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1177,
+      "pr_title": "ci: anchor action to commit",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1177",
+      "pr_body": "**Description**\r\n\r\n- Anchoring to safe commit as in https://github.com/asyncapi/website/blob/master/.github/workflows/validate-case-studies-structures.yaml#L20\r\n\r\nRef: https://www.stepsecurity.io/blog/harden-runner-detection-tj-actions-changed-files-action-is-compromised\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-03-17T15:16:51Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 7,
+      "deletions": 7,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1162,
+      "pr_title": "fix: upgrade asyncapi-react to latest version",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1162",
+      "pr_body": "**Related issue(s)**\r\n#1161 \r\nhttps://github.com/asyncapi/asyncapi-react/issues/1117",
+      "merged_at": "2025-03-13T10:21:01Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 344,
+      "deletions": 108,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1172,
+      "pr_title": "fix: include next.config.js",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1172",
+      "pr_body": "**Description**\r\n\r\n- Need to include next.config.js for use in cli.\r\n\r\n**Related issue(s)**\r\nhttps://github.com/asyncapi/cli/pull/1695\r\n\r\nFixes: #1159\nFixes https://github.com/asyncapi/cli/issues/1718",
+      "merged_at": "2025-03-13T08:18:57Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 8,
+      "deletions": 2,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "AayushSaini101",
+          "avatar_url": "https://avatars.githubusercontent.com/u/60972989?u=dbb940a5f65b9ae68c61203fdff5f5b6cf1133b4&v=4"
+        },
+        {
+          "login": "princerajpoot20",
+          "avatar_url": "https://avatars.githubusercontent.com/u/44585452?u=fa0f6a137d8f8613707cc500dbbc19066be78bd8&v=4"
+        },
+        {
+          "login": "magicmatatjahu",
+          "avatar_url": "https://avatars.githubusercontent.com/u/20404945?u=5afe9bbf41d5492be76122931d4cfd1e1c4bcb41&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1151,
+      "pr_title": "chore: add title and other metadata",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1151",
+      "pr_body": "**Description**\r\n\r\nCurrently title just shows the URL of the website which is not good.\r\n",
+      "merged_at": "2024-10-31T11:32:43Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 13312,
+      "deletions": 11308,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 1135,
+      "pr_title": "feat: implement sharing of document through netlify blobs",
+      "pr_url": "https://github.com/asyncapi/studio/pull/1135",
+      "pr_body": "**Description**\r\n\r\n- Added functionality for sharing of AsyncAPI documents through serverless functions and netlify blobs.\r\n- The base64 version is still present in case someone don't wish the document to be stored at our netlify stores.\r\n\r\n> [!IMPORTANT]\r\n> I had tried implementing this through `edge functions` but turns out that support for npm modules is still sketchy out there leading to the following failure https://app.netlify.com/sites/share-studio/deploys/66e7f0045f2439ebfeadeae6#L150\r\n>  More details: https://ntl.fyi/edge-functions-npm\r\n\r\n**Related issue(s)**\r\nResolves #127\r\nResolves #1030",
+      "merged_at": "2024-09-20T14:32:42Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "enhancement",
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 348,
+      "deletions": 126,
+      "files_changed": 15,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 841,
+      "pr_title": "chore: make v3 default",
+      "pr_url": "https://github.com/asyncapi/studio/pull/841",
+      "pr_body": "**Description**\r\n\r\n- Make v3 as the default\r\n- When loading V3 is default\r\n\r\n**Related issue(s)**\r\nFixes #832 ",
+      "merged_at": "2023-11-08T17:46:16Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "autoupdate"
+      ],
+      "additions": 112,
+      "deletions": 82,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        },
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 738,
+      "pr_title": "feat: setup a new next app on studio next",
+      "pr_url": "https://github.com/asyncapi/studio/pull/738",
+      "pr_body": "**Description**\r\n\r\n- Setup a new next app in studio-next folder\r\n\r\n**Related issue(s)**\r\n\r\nResolves #727 ",
+      "merged_at": "2023-08-29T06:17:21Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 928,
+      "deletions": 344,
+      "files_changed": 13,
+      "reviewers": [
+        {
+          "login": "fmvilas",
+          "avatar_url": "https://avatars.githubusercontent.com/u/242119?u=054944191c2b414228896f7a8b2a20a86a4833da&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 997,
+      "pr_title": "feat: add editor in next.js",
+      "pr_url": "https://github.com/asyncapi/studio/pull/997",
+      "pr_body": "**Description**\r\n\r\n- Add editor to the studio-next in next.js\r\n- Using code mirror instead of Monaco\r\n- Is a minimal editor with file state and local storage baked into it \r\n- Use `esc + tab` for the normal tab and just `tab` if you want in the editor.\r\n\r\n**Related issue(s)**\r\nFixes #684 ",
+      "merged_at": "2024-03-13T10:00:32Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 760,
+      "deletions": 11,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 618,
+      "pr_title": "feat: add share functionality",
+      "pr_url": "https://github.com/asyncapi/studio/pull/618",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- A share functionality has been added to the toolbar.\r\n- It converts the file contents to Base64 format for ease of sharing\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->\r\nFixes #463 \r\nBlocked by #807 ",
+      "merged_at": "2023-10-24T14:40:51Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 62,
+      "deletions": 5,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/studio",
+      "pr_number": 639,
+      "pr_title": "fix: handle unexpected file formats",
+      "pr_url": "https://github.com/asyncapi/studio/pull/639",
+      "pr_body": "**Description**\r\n\r\n- I have added an accept attribute for better user experience by showing the files which are supported( currently JSON and YAML).\r\n- Also there is a checker in import file which compares the MIME type as it cannot be handled in HTML.\r\n\r\n**Related issue(s)**\r\nFixes #623 ",
+      "merged_at": "2023-08-04T08:58:36Z",
+      "language": "TypeScript",
+      "repo_stars": 208,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 11,
+      "deletions": 1,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "Amzani",
+          "avatar_url": "https://avatars.githubusercontent.com/u/554438?u=2c3b70358f940e62182b922ea492f1c1d5c1d834&v=4"
+        },
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/parser-js",
+      "pr_number": 1057,
+      "pr_title": "docs: update links to new monorepo ones",
+      "pr_url": "https://github.com/asyncapi/parser-js/pull/1057",
+      "pr_body": "**Description**\r\n\r\n- Links in Readme were not working.",
+      "merged_at": "2024-12-03T21:44:26Z",
+      "language": "TypeScript",
+      "repo_stars": 142,
+      "repo_description": "AsyncAPI parser for Javascript (browser-compatible too).",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "jonaslagoni",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13396189?u=666b4fff678bbc64a0ac110b484fa0b4970aed02&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 2284,
+      "pr_title": "fix: cancel event workflow",
+      "pr_url": "https://github.com/asyncapi/community/pull/2284",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- Run was not working due to invalid yaml: https://github.com/asyncapi/community/actions/runs/21896721619\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n* **Chores**\n  * Enhanced GitHub Actions workflow dependency caching to improve build pipeline efficiency.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2026-02-11T15:49:16Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "bandantonio",
+          "avatar_url": "https://avatars.githubusercontent.com/u/16765690?u=0c7e053ee26a16009c6b54ee3f90f0d70621be01&v=4"
+        },
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 2075,
+      "pr_title": "ci: tighten security of github actions",
+      "pr_url": "https://github.com/asyncapi/community/pull/2075",
+      "pr_body": "**Description**\r\n\r\nThis pull request updates several GitHub Actions workflows to improve maintainability, security, and consistency by standardizing how environment variables are passed and referenced, and by pinning action versions to specific commits. The changes primarily affect automated processes for verifying TSC membership, handling event creation and cancellation, and voting workflows.\r\n\r\n**Environment variable handling and workflow consistency:**\r\n\r\n* Updated multiple workflows (`.github/actions/verifyTSCMember/action.yml`, `.github/workflows/cancel-event.yml`, `.github/workflows/vote-verifcation.yml`) to use environment variables instead of string interpolation for passing data to scripts, improving reliability and clarity. [[1]](diffhunk://#diff-143cc555ba7be8515ffac35135b493be794907a67c0afd0e1f838509486673a4R25-R31) [[2]](diffhunk://#diff-cb89f8d09f36fb15efa8e25e91be522e1c12d923dff6c1019662a45c1d0aa853R30-R36) [[3]](diffhunk://#diff-6d27f6d81f75a14483e7317a6d35826bc6a1f9d22a55b3f86921d3a157bde8a9R22-R71)\r\n* Standardized shell script usage in voting workflows to reference environment variables (e.g., `COMMENT_BODY`, `ISSUE_NUMBER`) for label management, ensuring consistent and error-free variable access.\r\n\r\n**Security and maintainability improvements:**\r\n\r\n* Pinned GitHub Actions (`JasonEtco/create-an-issue`, `m1ner79/Github-Twittction`) to specific commit SHAs in `.github/workflows/create-event-workflow-reusable.yml`, reducing the risk of unexpected changes from upstream updates. [[1]](diffhunk://#diff-4ac0122dc1e5a7dce923ef68bd9c172cdf214773f11f569ef6a40046945eec88L124-R124) [[2]](diffhunk://#diff-4ac0122dc1e5a7dce923ef68bd9c172cdf214773f11f569ef6a40046945eec88L151-R151)\r\n\r\n**Documentation updates:**\r\n\r\n* Added a description field to `.github/actions/verifyTSCMember/action.yml` to clarify the purpose of the action for future maintainers.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n## Summary by CodeRabbit\n\n* **Chores**\n  * Added a clear description and required commenter name input to the member verification action; exposes a membership result output.\n  * Updated workflows to use environment variables for actor, comment body, issue number, and closed timestamp, improving consistency and logs without changing behavior.\n  * Pinned third-party actions to specific commit SHAs for reproducible and predictable CI runs.\n* **Refactor**\n  * Shifted scripts to read values from environment variables instead of inline context expressions.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2025-09-15T18:45:01Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 27,
+      "deletions": 14,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 2004,
+      "pr_title": "chore: migrate from sendgrid to mailjet",
+      "pr_url": "https://github.com/asyncapi/community/pull/2004",
+      "pr_body": "**Description**\r\n\r\nSadly, due to sendgrid stopping its free plans we have to migrate to another mailing service.\r\n<img width=\"1016\" height=\"930\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5c64c241-290c-4771-bff1-b077030e9064\" />\r\n\r\nProof of working: https://github.com/ash17290/asyncapi-community/actions/runs/16524890677/job/46735556645\r\n\r\n**TO-DO**\r\n@derberg you would have to create an account in [mailjet](https://app.mailjet.com/signup?lang=en_US). And verify the asyncapi mail and get the public and secret keys from API management. These need to be stored in `MAILJET_PUBLIC_KEY` and `MAILJET_PRIVATE_KEY` secret respectively.\r\n\r\nThe older sendgrid one can be removed.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n## Summary by CodeRabbit\n\n* **Chores**\n  * Switched email delivery service from SendGrid to Mailjet for all notification emails.\n  * Updated environment variables and dependencies to support Mailjet integration.\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+      "merged_at": "2025-07-28T16:51:03Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [],
+      "additions": 34,
+      "deletions": 15,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1808,
+      "pr_title": "feat: add voting notification for TSC",
+      "pr_url": "https://github.com/asyncapi/community/pull/1808",
+      "pr_body": "**Description**\r\n\r\n- Adds ability of sending emails to TSC members reminding them regarding voting.\r\n\r\n**Proof**\r\nSuccessful workflow: https://github.com/ash17290/asyncapi-community/actions/runs/13998776402/job/39200217538\r\n\r\n**Initial Mails**\r\n1. TSC Voting reminder:\r\n![image](https://github.com/user-attachments/assets/9dcb759a-94b9-48fe-a8a3-3b43336532be)\r\n\r\n\r\n**Related issue(s)**\r\nFixes #1739 ",
+      "merged_at": "2025-04-01T13:50:23Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 246,
+      "deletions": 15,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1337,
+      "pr_title": "ci: add workflow for automated vote notification",
+      "pr_url": "https://github.com/asyncapi/community/pull/1337",
+      "pr_body": "**Description**\r\n\r\n- Checks current votes and sends weekly notification to pending members.\r\n\r\n**Related issue(s)**\r\nCloses #1163 ",
+      "merged_at": "2025-02-12T16:13:58Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 262,
+      "deletions": 1,
+      "files_changed": 3,
+      "reviewers": [],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1228,
+      "pr_title": "chore: update slack automation docs",
+      "pr_url": "https://github.com/asyncapi/community/pull/1228",
+      "pr_body": "Please see #1072 ",
+      "merged_at": "2024-06-05T11:26:39Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 5,
+      "deletions": 1,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "smoya",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1083296?u=1500b30ae305a634afb868c7aace47c75c01cff8&v=4"
+        },
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1131,
+      "pr_title": "feat: initial infra for slack intergration",
+      "pr_url": "https://github.com/asyncapi/community/pull/1131",
+      "pr_body": "**Description**\r\n\r\n- Sets up the initial infrastructure needed for Slack integration.\r\n\r\n**Tasks**\r\n- [x] Initialise Terraform files\r\n- [x] Make a GitHub Workflow\r\n- [x] Test workflow on personal [repo](https://github.com/Shurtu-gal/slack-protoptype)\r\n- [x] Add remaining channels and groups as required.\r\n- [x] Add slack handles in working groups.\r\n- [ ] https://github.com/asyncapi/community/pull/1143\r\n\r\n\r\n**Related issue(s)**\r\nFixes #1072 ",
+      "merged_at": "2024-05-08T13:38:30Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 1777,
+      "deletions": 5,
+      "files_changed": 14,
+      "reviewers": [],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1209,
+      "pr_title": "ci: watch the slack workflow for changes as well",
+      "pr_url": "https://github.com/asyncapi/community/pull/1209",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2024-05-14T10:26:15Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1205,
+      "pr_title": "chore: change SLACK_TOKEN to SLACK_INFRA_TOKEN",
+      "pr_url": "https://github.com/asyncapi/community/pull/1205",
+      "pr_body": "> [!IMPORTANT]\r\n> @derberg could you add the secret before merging this.\r\n\r\n**Related issue(s)**\r\nSee also #1131 ",
+      "merged_at": "2024-05-13T07:44:24Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1203,
+      "pr_title": "chore: fix working groups file",
+      "pr_url": "https://github.com/asyncapi/community/pull/1203",
+      "pr_body": "**Description**\r\n\r\n- This fixes the error in `WORKING_GROUPS.yaml` file.\r\n\r\n**Related issue(s)**\r\n\r\nRelates to https://github.com/asyncapi/community/pull/1131",
+      "merged_at": "2024-05-09T02:44:11Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "smoya",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1083296?u=1500b30ae305a634afb868c7aace47c75c01cff8&v=4"
+        },
+        {
+          "login": "quetzalliwrites",
+          "avatar_url": "https://avatars.githubusercontent.com/u/19964402?u=d479f6d63bcd946783690ab657dd7d9fd512ff88&v=4"
+        }
+      ],
+      "merged_by": "quetzalliwrites",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1026,
+      "pr_title": "chore(tsc): add Ashish Padhy as a new TSC member",
+      "pr_url": "https://github.com/asyncapi/community/pull/1026",
+      "pr_body": "As a code maintainer of `github-action-for-cli` I would like to apply for TSC.\r\nThanks",
+      "merged_at": "2024-01-25T19:16:49Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 9,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/community",
+      "pr_number": 1025,
+      "pr_title": "ci: checkout of PR branch is not working",
+      "pr_url": "https://github.com/asyncapi/community/pull/1025",
+      "pr_body": "**Description**\r\n\r\n- Adds the repo input also to the checkout actions input.\r\n\r\n**Testing the workflow change**\r\nSuccessful run:- https://github.com/ash17290/asyncapi-community/actions/runs/7657528372\r\n\r\n**Related issue(s)**\r\nFixes #1024 \r\n",
+      "merged_at": "2024-01-25T17:37:54Z",
+      "language": "JavaScript",
+      "repo_stars": 138,
+      "repo_description": "AsyncAPI community-related stuff.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/glee",
+      "pr_number": 823,
+      "pr_title": "chore(ci): change pages to markdown",
+      "pr_url": "https://github.com/asyncapi-archived-repos/glee/pull/823",
+      "pr_body": "See https://github.com/asyncapi/website/pull/2938",
+      "merged_at": "2024-05-23T10:12:55Z",
+      "language": "HTML",
+      "repo_stars": 96,
+      "repo_description": "Glee — The AsyncAPI framework that will make you smile again :)",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 3,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/vs-asyncapi-preview",
+      "pr_number": 289,
+      "pr_title": "chore: update License",
+      "pr_url": "https://github.com/asyncapi/vs-asyncapi-preview/pull/289",
+      "pr_body": "## Description\r\n\r\nThis is to remove duplicate License or update the license to Apache 2.0.\r\nMore info can be found in https://github.com/asyncapi/.github/issues/357",
+      "merged_at": "2025-10-14T06:39:02Z",
+      "language": "TypeScript",
+      "repo_stars": 60,
+      "repo_description": "VSCode AsyncAPI Preview Extension",
+      "labels": [
+        "ready-to-merge",
+        "released"
+      ],
+      "additions": 0,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "ivangsa",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1246876?v=4"
+        }
+      ],
+      "merged_by": "Ruchip16",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 405,
+      "pr_title": "chore: prepare for archival",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/405",
+      "pr_body": "**Description**\r\n\r\n- Archive the project after migration\r\n\r\n**Related issue(s)**\r\n#396 ",
+      "merged_at": "2025-01-22T08:30:51Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [],
+      "additions": 27,
+      "deletions": 3,
+      "files_changed": 4,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 348,
+      "pr_title": "feat!: refactor action to be CLI based",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/348",
+      "pr_body": "### Description\r\nThe PR changes the GitHub action from being just a generator to an all-in-one tool.\r\n\r\n### What's New:\r\n- Introduced new commands: **validate, convert, optimise**.\r\n- Enabled model generation by language.\r\n\r\n### Changes Made\r\n- Removed all NodeJS files and dependencies from the GitHub Action.\r\n- Refactored the action to expose the Command-Line Interface (CLI) functionality through the Docker container using a bash script.\r\n- Introduced a Makefile to streamline and simplify the development process.\r\n- Implemented a bash script that dynamically executes commands based on user inputs, transforming the action into a comprehensive interface for CLI operations.\r\n\r\n### Breaking Changes:\r\n\r\nPreviously, the parameter option was exclusive to template parameters. It has now been expanded to apply to all commands. Therefore, users must now add -p before template params for the same functionality.\r\n\r\n### Things left\r\n\r\n- [x] Update README\r\n- [x] Add tests to test various edge cases\r\n- [x] Write a test workflow for production tests\r\n- [x] Release 3.0\r\n- [x] Rename Repository.\r\n\r\n\r\n**Related issue(s)**\r\nFixes #281 ",
+      "merged_at": "2024-01-08T20:29:39Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "bounty"
+      ],
+      "additions": 1158,
+      "deletions": 24934,
+      "files_changed": 22,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 398,
+      "pr_title": "ci: remove fail test",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/398",
+      "pr_body": "**Description**\r\n\r\n- Update bundle command\r\n- Remove failing test",
+      "merged_at": "2024-07-22T12:13:04Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 7,
+      "deletions": 7,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 377,
+      "pr_title": "fix: change all action versions from 3.0.2 -> 3.1.1",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/377",
+      "pr_body": "**Description**\r\n\r\n- Update versions from 3.0.2 -> 3.1.1\r\n\r\n**Related issue(s)**\r\nFixes: #374 ",
+      "merged_at": "2024-01-15T09:49:44Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 7,
+      "deletions": 7,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 375,
+      "pr_title": "feat: add docker support to action directly",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/375",
+      "pr_body": "**Description**\r\n\r\n- Update README to use official names as per marketplace instead of docker-image\r\n- Add support for a bump of version in action.yml version.\r\n\r\n**Related issue(s)**\r\nFixes #374, #368",
+      "merged_at": "2024-01-15T09:20:49Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 164,
+      "deletions": 21,
+      "files_changed": 8,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 373,
+      "pr_title": "chore: add bot-check to test-action.yml",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/373",
+      "pr_body": "**Description**\r\n\r\n* add `bump:version` to `package.json`\r\n* add bot-check to `test-action.yml`",
+      "merged_at": "2024-01-09T14:54:14Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 43,
+      "deletions": 1,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/github-action-for-cli",
+      "pr_number": 371,
+      "pr_title": "fix: rename package name to `github-action-for-cli`",
+      "pr_url": "https://github.com/asyncapi-archived-repos/github-action-for-cli/pull/371",
+      "pr_body": "**Description**\r\n\r\n- Add version to package.json\r\n- Rename package name to `github-action-for-cli` in multiple places.",
+      "merged_at": "2024-01-09T08:04:57Z",
+      "language": "Shell",
+      "repo_stars": 50,
+      "repo_description": "GitHub Action with generator, validator, converter and others - all in one for your AsyncAPI documents with AsyncAPI CLI as backbone",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 17,
+      "deletions": 14,
+      "files_changed": 6,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/conference-website",
+      "pr_number": 1026,
+      "pr_title": "chore: allow sponsors to be seen",
+      "pr_url": "https://github.com/asyncapi/conference-website/pull/1026",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-09T14:29:05Z",
+      "language": "TypeScript",
+      "repo_stars": 46,
+      "repo_description": "Website for the AsyncAPI online conference",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 48,
+      "deletions": 37,
+      "files_changed": 6,
+      "reviewers": [
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/conference-website",
+      "pr_number": 1024,
+      "pr_title": "ci: allow sync PRs to be automerged",
+      "pr_url": "https://github.com/asyncapi/conference-website/pull/1024",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-09T13:04:29Z",
+      "language": "TypeScript",
+      "repo_stars": 46,
+      "repo_description": "Website for the AsyncAPI online conference",
+      "labels": [],
+      "additions": 1,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        }
+      ],
+      "merged_by": "thulieblack",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/conference-website",
+      "pr_number": 1022,
+      "pr_title": "ci: allow sync PRs to be automerged",
+      "pr_url": "https://github.com/asyncapi/conference-website/pull/1022",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-09T12:53:27Z",
+      "language": "TypeScript",
+      "repo_stars": 46,
+      "repo_description": "Website for the AsyncAPI online conference",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        }
+      ],
+      "merged_by": "thulieblack",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/conference-website",
+      "pr_number": 1011,
+      "pr_title": "feat: pretalx cfp integration with conf website",
+      "pr_url": "https://github.com/asyncapi/conference-website/pull/1011",
+      "pr_body": "**Description**\r\n\r\nAdds Pretalx-backed CFP and agenda support for the conference website, plus the DigitalOcean deployment setup for running Pretalx with the AsyncAPI plugin.\r\n\r\nThis includes:\r\n\r\n- Pretalx sync for events, speakers, city data, CFP metadata, images, and agenda\r\n- CFP deadline handling on the website\r\n- Pretalx media/static routing through nginx so uploaded images work\r\n- AsyncAPI Pretalx plugin metadata support, including `image_url`\r\n- DigitalOcean deployment workflow and setup docs\r\n- Backup, cron, Mailjet, and production setup notes\r\n\r\nThe deploy and sync workflows are now running successfully on the test setup:\r\n\r\n- Deploy: https://github.com/asyncapi-actions-test/conference-website/actions/runs/27099260016\r\n- Sync: https://github.com/asyncapi-actions-test/conference-website/actions/runs/27099192867/job/79976705921\r\n- Test PR: asyncapi-actions-test#2\r\n\r\n**Related issue(s)**\r\n\r\nFixes #986",
+      "merged_at": "2026-06-09T12:27:21Z",
+      "language": "TypeScript",
+      "repo_stars": 46,
+      "repo_description": "Website for the AsyncAPI online conference",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 3062,
+      "deletions": 815,
+      "files_changed": 62,
+      "reviewers": [
+        {
+          "login": "thulieblack",
+          "avatar_url": "https://avatars.githubusercontent.com/u/66913810?u=0e3a412e99afe4ba1649b56c320ec3ff35ff7eef&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 402,
+      "pr_title": "ci: fix removal of rtm label workflow",
+      "pr_url": "https://github.com/asyncapi/.github/pull/402",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-05T14:17:46Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 4,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 401,
+      "pr_title": "ci: fix sonarcloud issues and pin github owned actions",
+      "pr_url": "https://github.com/asyncapi/.github/pull/401",
+      "pr_body": "**Description**\r\n\r\n- `github.actor` has been replaced by non-forgeable content.\r\n- pin github owned actions.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-05T11:08:29Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 98,
+      "deletions": 100,
+      "files_changed": 28,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 399,
+      "pr_title": "ci: need to use GH_TOKEN for labeling",
+      "pr_url": "https://github.com/asyncapi/.github/pull/399",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- GITHUB_TOKEN adding labels cannot trigger new workflows. Leading to a little broken merging pipeline.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-05-08T10:35:05Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [],
+      "additions": 8,
+      "deletions": 3,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 393,
+      "pr_title": "ci: github workflow linter and security validator",
+      "pr_url": "https://github.com/asyncapi/.github/pull/393",
+      "pr_body": "\r\n## Progress Tracker\r\n\r\n### Validate workflow files\r\n\r\nThe flow would be -> \r\n1. yamlint to validate the syntax of the yaml files.\r\n2. Check against schema using ajv to make sure the workflow files are following the correct structure and not missing any required fields.\r\n3. Use action-lint to check for any potential security issues or best practices in the workflow files. It also checks the params for popular actions.\r\n4. Use zizmor to check for any potential security issues in the workflow files.\r\n\r\n### Github workflows\r\n\r\n- [x] [zizmor.yml](zizmor.yml)\r\n- [x] [add-good-first-issue-labels.yml](.github/workflows/add-good-first-issue-labels.yml) [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/23940582027) and [Test Issue Comment](https://github.com/asyncapi-actions-test/asyncapi-github/issues/11#issuecomment-4182608726)\r\n- [x] [automerge-for-humans-add-ready-to-merge-or-do-not-merge-label.yml](.github/workflows/automerge-for-humans-add-ready-to-merge-or-do-not-merge-label.yml) - Uses GITHUB_TOKEN instead of GH_TOKEN and added pull-requests write permissions to be able write to PR issues and read PR metadata from the issue pull_request URL. [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/13) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/24119992834).\r\n- [x] [automerge-for-humans-remove-ready-to-merge-label-on-edit.yml](.github/workflows/automerge-for-humans-remove-ready-to-merge-label-on-edit.yml) - Changed to pull_request instead of pull_request_target as secrets access not needed. [Test workflow run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/24142906673/job/70448978104).\r\n- [x] [automerge-orphans.yml](.github/workflows/automerge-orphans.yml) - GITHUB_TOKEN enough as just querying for PRs and informing in slack.\r\n- [x] [bounty-program-commands.yml](.github/workflows/bounty-program-commands.yml) - Fix allowlist as earlier it was just collapsing to `aeworxet` instead of checking for either. [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/13) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/24142666824/job/70448108541).\r\n- [x] [bump.yml](.github/workflows/bump.yml)\r\n- [x] [global-remover.yml](.github/workflows/global-remover.yml) - Removed this file as not needed.\r\n- [x] [global-replicator.yml](.github/workflows/global-replicator.yml)\r\n- [x] [help-command.yml](.github/workflows/help-command.yml) [Issue Comment](https://github.com/asyncapi-actions-test/asyncapi-github/issues/10#issuecomment-4182003782) and [Workflow](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/23935538387/job/69811125732)\r\n- [x] [if-docker-pr-testing.yml](.github/workflows/if-docker-pr-testing.yml)\r\n- [x] [if-go-pr-testing.yml](.github/workflows/if-go-pr-testing.yml)\r\n- [x] [if-nodejs-pr-testing.yml](.github/workflows/if-nodejs-pr-testing.yml) [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/22997778960)\r\n- [x] [if-nodejs-release.yml](.github/workflows/if-nodejs-release.yml) - Permissions were already well defined. \r\n- [x] [if-nodejs-version-bump.yml](.github/workflows/if-nodejs-version-bump.yml) GITHUB_TOKEN used instead of GH_TOKEN and permissions added to the workflow and the job. [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/8) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/23110097695).\r\n- [x] [issues-prs-notifications.yml](.github/workflows/issues-prs-notifications.yml) No permissions needed since the workflow only reads context data. Pull request target not a big problem but can have spam notifications or phishing links. \r\n- [x] [lint-pr-title.yml](.github/workflows/lint-pr-title.yml) - Using GITHUB_TOKEN instead of GH_TOKEN and added permissions to the workflow and the job. [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/7#issuecomment-4045958191) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/22999531548/job/66780332833?pr=7)\r\n- [x] [notify-tsc-members-mention.yml](.github/workflows/notify-tsc-members-mention.yml) - pull_request_target not a big issue for this one. Mailchimp script needs to be tightened though.\r\n- [x] [please-take-a-look-command.yml](.github/workflows/please-take-a-look-command.yml) - permissions added to the workflow. [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/3#issuecomment-4031325220) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/22904380860/job/66458939263)\r\n- [x] [release-announcements.yml](.github/workflows/release-announcements.yml) Just added content read permissions and removed checkout persist credentials.\r\n- [x] [stale-issues-prs.yml](.github/workflows/stale-issues-prs.yml) - Permissions added to the workflow and the job. [Test Issue](https://github.com/asyncapi-actions-test/asyncapi-github/issues/2#issuecomment-4029175489) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/22891096690)\r\n- [x] [transfer-issue.yml](.github/workflows/transfer-issue.yml) Removed that as it was not working right now.\r\n- [x] [update-docs-on-docs-commits.yml](.github/workflows/update-docs-on-docs-commits.yml) - Just added content read permissions since the workflow uses GH_TOKEN and removed checkout persist credentials.\r\n- [x] [update-maintainers-trigger.yaml](.github/workflows/update-maintainers-trigger.yaml) Didn't do too much, just added content read permissions since the workflow uses GH_TOKEN.\r\n- [x] [welcome-first-time-contrib.yml](.github/workflows/welcome-first-time-contrib.yml) - permissions tightened and GH_TOKEN -> GITHUB_TOKEN so that pull_request_target is no longer required. [Test Issue](https://github.com/asyncapi-actions-test/asyncapi-github/issues/2)\r\n- [x] [update-pr.yml](.github/workflows/update-pr.yml) - [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/5)\r\n- [x] [automerge.yml](.github/workflows/automerge.yml)\r\n- [x] [autoupdate.yml](.github/workflows/autoupdate.yml) [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/24183911502/job/70583650990)\r\n- [x] [automerge-for-humans-merging.yml](.github/workflows/automerge-for-humans-merging.yml) [Test PR](https://github.com/asyncapi-actions-test/asyncapi-github/pull/14) and [Test Workflow Run](https://github.com/asyncapi-actions-test/asyncapi-github/actions/runs/24184421062/job/70585393955).\r\n\r\n### Scripts\r\n\r\n- [x] [Mailchimp scripts](.github/workflows/scripts/mailchimp/) - Used AI for this as don't have much expertise in XSS security.\r\n  - htmlContent.js\r\n  - index.js\r\n  - package.json\r\n  - package-lock.json\r\n\r\n### Actions\r\n\r\n- [x] [get-node-version-from-package-lock](.github/actions/get-node-version-from-package-lock/)\r\n  - action.yml\r\n  - README.md\r\n- [x] [slackify-markdown](.github/actions/slackify-markdown/) - Nothing to tighten here as the action only takes an input and returns an output, no API calls or anything.\r\n  - action.yml\r\n\r\n\r\n## Add actions-permission monitoring to the issues.\r\n\r\n## Still need to verify\r\n\r\n- [issues-prs-notifications.yml](.github/workflows/issues-prs-notifications.yml) - Spam notifications need to be discussed.\r\n- [global-remover.yml](.github/workflows/global-remover.yml) - Removed this file as not needed anymore\r\n\r\n**Related issue(s)**\r\nFixes #388 ",
+      "merged_at": "2026-04-22T16:07:27Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge",
+        "autoupdate",
+        "bounty"
+      ],
+      "additions": 430,
+      "deletions": 170,
+      "files_changed": 32,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 370,
+      "pr_title": "chore: add @Florence-Njeri and myself as codeowners",
+      "pr_url": "https://github.com/asyncapi/.github/pull/370",
+      "pr_body": "**Description**\r\n\r\n- Remove @alequetzalli and @KhudaDad414 from CODEOWNERS and add @Florence-Njeri and myself.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-12-04T16:28:50Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 362,
+      "pr_title": "ci: use new bump action version",
+      "pr_url": "https://github.com/asyncapi/.github/pull/362",
+      "pr_body": "**Description**\r\n\r\n- Support for mono-repos have been rolled out with https://github.com/derberg/npm-dependency-manager-for-your-github-org/pull/17.\r\n\r\n**Related issue(s)**\r\nFixes https://github.com/asyncapi/studio/issues/1161",
+      "merged_at": "2025-11-05T17:38:11Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 6,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 360,
+      "pr_title": "ci: license replicator",
+      "pr_url": "https://github.com/asyncapi/.github/pull/360",
+      "pr_body": "**Description**\r\n\r\n- This step would basically push Apache 2.0 LICENSE and NOTICE files to all repos.\r\n\r\n**Related issue(s)**\r\nFixes #357 ",
+      "merged_at": "2025-10-27T08:28:24Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 226,
+      "deletions": 1,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 355,
+      "pr_title": "ci: tighten security of github actions",
+      "pr_url": "https://github.com/asyncapi/.github/pull/355",
+      "pr_body": "**Description**\r\n\r\nThis pull request refactors several GitHub Actions workflow files to standardize environment variable usage and improve script reliability. The main changes involve moving dynamic values (such as actor names, release tags, and resource URLs) into environment variables, and updating scripts to reference these variables. This approach enhances consistency, readability, and maintainability across workflows.\r\n\r\n**Environment variable standardization and usage**\r\n\r\n* Updated all workflow steps that reference dynamic GitHub context values (e.g., `github.actor`, `github.event.release.tag_name`) to first assign these values to environment variables, and then use the variables in scripts and markdown. This change affects workflows for automerge, bounty program commands, help command, release announcements, issue/PR notifications, and version bumping. [[1]](diffhunk://#diff-4361be125ac2f4494c14f59834fea63866d799d40ce72136be69673afe31c956R30-R31) [[2]](diffhunk://#diff-3d2a5e4a007c252685348e39a8459db938d36155cf4e090b95797fb5e13b5edfR36-R44) [[3]](diffhunk://#diff-0aa3d5239c40ff886cd20addd2af323d5fb30b870f443b1728cd05439725c632R18-R19) [[4]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efR22-R36) [[5]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R26-R31) [[6]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R48-R53) [[7]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R70-R75) [[8]](diffhunk://#diff-ef4f20ad9ac611c67466a8f25e69c3924ed476b297b5dd67f54829c012ea3a00L49-R65)\r\n\r\n* Modified all markdown and comment bodies to interpolate environment variables (e.g., `process.env.ACTOR`, `${ env.RELEASE_TAG }`) instead of direct GitHub context references, ensuring correct values are used in comments and notifications. [[1]](diffhunk://#diff-4361be125ac2f4494c14f59834fea63866d799d40ce72136be69673afe31c956L59-R61) [[2]](diffhunk://#diff-3d2a5e4a007c252685348e39a8459db938d36155cf4e090b95797fb5e13b5edfR36-R44) [[3]](diffhunk://#diff-0aa3d5239c40ff886cd20addd2af323d5fb30b870f443b1728cd05439725c632L28-R30) [[4]](diffhunk://#diff-0aa3d5239c40ff886cd20addd2af323d5fb30b870f443b1728cd05439725c632R49-R58) [[5]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R26-R31) [[6]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R48-R53) [[7]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R70-R75) [[8]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efR22-R36) [[9]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efL65-R91)\r\n\r\n**Workflow reliability improvements**\r\n\r\n* Updated shell scripts to use quoted environment variables for safer value handling and output assignment, reducing risk of parsing errors (e.g., quoting variables in transfer-issue and release announcement workflows). [[1]](diffhunk://#diff-742a348466eea6179d567b7a11a13e2aa90aea88b4e78d1e6bc5e32f11b96ee8L26-R27) [[2]](diffhunk://#diff-742a348466eea6179d567b7a11a13e2aa90aea88b4e78d1e6bc5e32f11b96ee8L58-R62) [[3]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efL65-R91)\r\n\r\n* Changed workflow steps that create pull requests or send notifications to reference environment variables for commit messages, branch names, and notification bodies, ensuring consistent and accurate information. [[1]](diffhunk://#diff-ef4f20ad9ac611c67466a8f25e69c3924ed476b297b5dd67f54829c012ea3a00L49-R65) [[2]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R26-R31) [[3]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R48-R53) [[4]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R70-R75) [[5]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efR22-R36)\r\n\r\n**Release and notification workflow enhancements**\r\n\r\n* Improved release announcement and notification workflows to use environment variables for release tags, repository names, author names, and URLs, ensuring messages and tweets reflect the correct release information. [[1]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efR22-R36) [[2]](diffhunk://#diff-01998cc27a2e688249c86ad4d18541d1fbd269a31b1d88be36a1ee5166adb4efL65-R91)\r\n\r\n* Updated Slack notification steps to use environment variables for issue, PR, and discussion titles, URLs, and bodies, improving message formatting and reliability. [[1]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R26-R31) [[2]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R48-R53) [[3]](diffhunk://#diff-a11f56fcb222b52b03a999b900106efe94324c94188966a6721cbd348c53f104R70-R75)\r\n\r\n**Minor script improvements**\r\n\r\n* Fixed shell script quoting and output assignment in the transfer-issue workflow for better reliability. [[1]](diffhunk://#diff-742a348466eea6179d567b7a11a13e2aa90aea88b4e78d1e6bc5e32f11b96ee8L26-R27) [[2]](diffhunk://#diff-742a348466eea6179d567b7a11a13e2aa90aea88b4e78d1e6bc5e32f11b96ee8L58-R62)\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-09-15T18:47:12Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 64,
+      "deletions": 22,
+      "files_changed": 7,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 332,
+      "pr_title": "ci: fix automerge workflow",
+      "pr_url": "https://github.com/asyncapi/.github/pull/332",
+      "pr_body": "**Description**\r\n\r\nRemoves unnecessary stuff passing b/w outputs.\r\n\r\n**Related issue(s)**\r\nFixes #331",
+      "merged_at": "2025-03-18T16:40:07Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 23,
+      "deletions": 17,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 330,
+      "pr_title": "ci: maintenance of workflows",
+      "pr_url": "https://github.com/asyncapi/.github/pull/330",
+      "pr_body": "**Description**\r\n\r\n- Updation of workflow versions.\r\n- Making all actions versioned using commits for security purposes.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2025-03-17T17:58:26Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 75,
+      "deletions": 78,
+      "files_changed": 23,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 327,
+      "pr_title": "ci: fix co-authors with pagination",
+      "pr_url": "https://github.com/asyncapi/.github/pull/327",
+      "pr_body": "**Description**\r\n\r\n- Fixed coauthor list not appearing properly.\r\n- Added proper pagination for larger PRs.\r\n\r\n**Workflow example**\r\nhttps://github.com/Shurtu-gal/action-test-bed/actions/runs/13243968167/job/36965817715\r\n\r\n**Related issue(s)**\r\nFixes #263 ",
+      "merged_at": "2025-02-17T10:28:59Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 60,
+      "deletions": 21,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 262,
+      "pr_title": "feat: add autoupdate-workflow",
+      "pr_url": "https://github.com/asyncapi/.github/pull/262",
+      "pr_body": "**Description**\r\n\r\n- Replaces previous auto-update workflow with the current one.\r\n- Uses an action developed by me :- https://github.com/marketplace/actions/autoupdate-fork-action\r\n- The action currently runs on push to branches or `/update` comment and updates PRs pointing to it and having `autoupdate` label in it.\r\n- Update `/help` to have `/update` in it.\r\n\r\n**Related issue(s)**\r\nFixes #227 ",
+      "merged_at": "2024-04-18T10:46:01Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge",
+        "autoupdate"
+      ],
+      "additions": 142,
+      "deletions": 37,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 276,
+      "pr_title": "chore: add saunter to ignored repos list",
+      "pr_url": "https://github.com/asyncapi/.github/pull/276",
+      "pr_body": "**Description**\r\n\r\nAdds [saunter](https://github.com/asyncapi/saunter) to `repos_to_ignore` to prevent replication of workflow and bumping of packages.\r\n\r\n**Related issue(s)**\r\nRequested by @derberg in https://github.com/asyncapi/.github/pull/274#pullrequestreview-1928526340",
+      "merged_at": "2024-03-11T21:11:33Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 5,
+      "deletions": 5,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 274,
+      "pr_title": "chore: bump commit ref in `npm-dependency-manger` to latest",
+      "pr_url": "https://github.com/asyncapi/.github/pull/274",
+      "pr_body": "**Description**\r\n\r\n- Bumps commit ref after the action has been updated. \r\n- https://github.com/derberg/npm-dependency-manager-for-your-github-org/pull/15\r\n\r\n**Related issue(s)**\r\nFixes https://github.com/asyncapi/cli/issues/923\r\n\r\n",
+      "merged_at": "2024-03-11T21:13:09Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 1,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 259,
+      "pr_title": "docs: update readme for update-docs workflow",
+      "pr_url": "https://github.com/asyncapi/.github/pull/259",
+      "pr_body": "**Description**\r\n\r\n- Update README to add documentation for auto-update docs action workflow.\r\n\r\n**Related issue(s)**\r\nRelated to https://github.com/asyncapi/.github/pull/258",
+      "merged_at": "2023-11-07T13:37:46Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 1,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 258,
+      "pr_title": "ci: add update-docs workflow",
+      "pr_url": "https://github.com/asyncapi/.github/pull/258",
+      "pr_body": "**Description**\r\n- The given PR adds a new workflow responsible for generating docs and creating PR with them when there is a commit with docs: prefix.\r\n\r\n**Related issue(s)**\r\nFixes #242 ",
+      "merged_at": "2023-11-01T13:58:45Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 76,
+      "deletions": 1,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "animeshk923",
+          "avatar_url": "https://avatars.githubusercontent.com/u/99868037?u=2c9f638359e3ed6d1da30667b42af41b6de63614&v=4"
+        },
+        {
+          "login": "KhudaDad414",
+          "avatar_url": "https://avatars.githubusercontent.com/u/32505158?u=3b699a9d8baaca651fdd86bd729e7256670d626d&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/.github",
+      "pr_number": 241,
+      "pr_title": "ci: change dependency to devDependency",
+      "pr_url": "https://github.com/asyncapi/.github/pull/241",
+      "pr_body": "**Description**\r\nConvert conventional-changelog-conventionalcommits to devDependency.\r\n\r\n**Related issue(s)**\r\nFixes #237 ",
+      "merged_at": "2023-05-24T15:31:29Z",
+      "language": null,
+      "repo_stars": 36,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-archived-repos/server-api",
+      "pr_number": 430,
+      "pr_title": "feat: add deployment solution to digital ocean app platform",
+      "pr_url": "https://github.com/asyncapi-archived-repos/server-api/pull/430",
+      "pr_body": "**Description**\r\n\r\n- Add workflow for deployment to digital ocean droplets\r\n- Remove k8s helm chart files\r\n- Add digital ocean terraform files\r\n\r\n**Proof that it works**\r\n- The site is hosted at [http://142.93.209.65/v1/help/validate](http://142.93.209.65/v1/help/validate)\r\n- Successful workflow run:- https://github.com/ash17290/server-api/actions/runs/7476130464/job/20345827991\r\n\r\n**Things to be noted by the maintainer**\r\n- You have to add a public ssh key in https://github.com/Shurtu-gal/server-api/blob/feat/droplet/deployments/droplets/server-api.yaml#L14\r\n- Install terraform\r\n- Run terraform init and terraform apply\r\n- Copy the ipv4 from output.\r\n- Add the following secrets:\r\n   - HOST: ipv4 address of container\r\n   - USERNAME: asyncapi\r\n   - PORT: 22\r\n   - KEY: **Full Private Key for the public ssh key**\r\n\r\nNote: this is a single-time process.\r\n\r\n\r\n**Related issue(s)**\r\nFixes #317 ",
+      "merged_at": "2024-01-30T09:08:42Z",
+      "language": "TypeScript",
+      "repo_stars": 36,
+      "repo_description": "Server API providing official AsyncAPI tools",
+      "labels": [
+        "ready-to-merge",
+        "bounty"
+      ],
+      "additions": 141,
+      "deletions": 356,
+      "files_changed": 15,
+      "reviewers": [
+        {
+          "login": "smoya",
+          "avatar_url": "https://avatars.githubusercontent.com/u/1083296?u=1500b30ae305a634afb868c7aace47c75c01cff8&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/converter-js",
+      "pr_number": 311,
+      "pr_title": "feat!: remove postman conversion utilities",
+      "pr_url": "https://github.com/asyncapi/converter-js/pull/311",
+      "pr_body": "**Description**\r\n\r\n- [postman2openapi](https://github.com/kevinswiber/postman2openapi) is causing multiple issues in studio due to its wasm involvement.\r\n- After updating webpack and getting the generated files baselined with current standards, wasm file loading causes issues on browsers.\r\n- Tried [postman-to-openapi](https://github.com/joolfe/postman-to-openapi) but didn't work that well also.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-02-01T13:47:59Z",
+      "language": "TypeScript",
+      "repo_stars": 24,
+      "repo_description": "Convert to or migrate between AsyncAPI versions with the converter",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 5,
+      "deletions": 313,
+      "files_changed": 13,
+      "reviewers": [
+        {
+          "login": "jonaslagoni",
+          "avatar_url": "https://avatars.githubusercontent.com/u/13396189?u=666b4fff678bbc64a0ac110b484fa0b4970aed02&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/converter-js",
+      "pr_number": 309,
+      "pr_title": "feat: add 3.1.0 to version interface",
+      "pr_url": "https://github.com/asyncapi/converter-js/pull/309",
+      "pr_body": "**Description**\r\n\r\n- New version for spec released in https://github.com/asyncapi/spec/issues/1176 leading to build failure in studio.\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-01-31T10:57:23Z",
+      "language": "TypeScript",
+      "repo_stars": 24,
+      "repo_description": "Convert to or migrate between AsyncAPI versions with the converter",
+      "labels": [
+        "released",
+        "ready-to-merge"
+      ],
+      "additions": 542,
+      "deletions": 1,
+      "files_changed": 5,
+      "reviewers": [
+        {
+          "login": "fmvilas",
+          "avatar_url": "https://avatars.githubusercontent.com/u/242119?u=054944191c2b414228896f7a8b2a20a86a4833da&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/php-template",
+      "pr_number": 221,
+      "pr_title": "chore: update License",
+      "pr_url": "https://github.com/asyncapi/php-template/pull/221",
+      "pr_body": "## Description\r\n\r\nThis is to remove duplicate License or update the license to Apache 2.0.\r\nMore info can be found in https://github.com/asyncapi/.github/issues/357",
+      "merged_at": "2025-10-27T08:07:07Z",
+      "language": "PHP",
+      "repo_stars": 15,
+      "repo_description": "PHP Template for AsyncAPI generator",
+      "labels": [],
+      "additions": 0,
+      "deletions": 21,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/dotnet-rabbitmq-template",
+      "pr_number": 72,
+      "pr_title": "chore: remove License.md",
+      "pr_url": "https://github.com/asyncapi/dotnet-rabbitmq-template/pull/72",
+      "pr_body": "## Description\r\n\r\nThis is to remove duplicate License or update the license to Apache 2.0.\r\nMore info can be found in https://github.com/asyncapi/.github/issues/357\r\n",
+      "merged_at": "2025-10-27T08:09:14Z",
+      "language": "JavaScript",
+      "repo_stars": 13,
+      "repo_description": "This template is for generating a .NET C# wrapper for the RabbitMQ client based on your AsyncAPI document.",
+      "labels": [],
+      "additions": 0,
+      "deletions": 21,
+      "files_changed": 1,
+      "reviewers": [],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/optimizer",
+      "pr_number": 296,
+      "pr_title": "ci: remove old workflow",
+      "pr_url": "https://github.com/asyncapi/optimizer/pull/296",
+      "pr_body": "**Description**\r\n\r\n- Is superseded by new workflow: https://github.com/asyncapi/optimizer/blob/master/.github/workflows/update-maintainers-trigger.yaml\r\n\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-02-12T10:39:20Z",
+      "language": "TypeScript",
+      "repo_stars": 12,
+      "repo_description": "AsyncAPI offers many different ways to reuse certain parts of the document like messages or schemas definitions or references to external files, not to even mention the traits. There is a need for a tool that can be plugged into any workflows and optimize documents that are generated from code, but not only.",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 0,
+      "deletions": 177,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "aeworxet",
+          "avatar_url": "https://avatars.githubusercontent.com/u/16149591?u=0119801a6e32900426deb873b772092d7abf4b7f&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi/extensions-catalog",
+      "pr_number": 148,
+      "pr_title": "chore(ci): change pages to markdown",
+      "pr_url": "https://github.com/asyncapi/extensions-catalog/pull/148",
+      "pr_body": "See also https://github.com/asyncapi/website/pull/2938",
+      "merged_at": "2024-06-13T14:28:50Z",
+      "language": null,
+      "repo_stars": 11,
+      "repo_description": "Catalog of extensions for AsyncAPI specification",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 1,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "asyncapi-bot",
+      "showcase": true
+    },
+    {
+      "repo": "derberg/npm-dependency-manager-for-your-github-org",
+      "pr_number": 17,
+      "pr_title": "feat: add mono repo bumping functionality",
+      "pr_url": "https://github.com/derberg/npm-dependency-manager-for-your-github-org/pull/17",
+      "pr_body": "### Description\r\n\r\n- Search works completely fine as GitHub is still using legacy API: https://docs.github.com/en/search-github/searching-on-github/searching-code (was initially thinking this might be the problem but turned out to be not that)\r\n- Added support for package.json searching in monorepos.\r\n- Support has been added for yarn and pnpm as well.\r\n- Dependencies have been updated.\r\n- Commonjs ---> ES Modules due to execa not supporting CJS anymore.\r\n\r\n## Testing\r\n- Created a lab for testing the bumping functionality: https://github.com/orgs/asyncapi-actions-test/repositories\r\n- Successful Runs:\r\n  - https://github.com/asyncapi-actions-test/source-mono-repo/actions/runs/18448341605/job/52558296277 (MONOREPO)\r\n  - https://github.com/asyncapi-actions-test/source-repo/actions/runs/18448289294/job/52558181406 (SINGLE REPO)\r\n\r\n### Related issue(s)\r\n\r\nRelated to https://github.com/asyncapi/studio/issues/1161",
+      "merged_at": "2025-11-04T15:14:48Z",
+      "language": "JavaScript",
+      "repo_stars": 9,
+      "repo_description": "GitHub Action that handles automated update of dependencies in package.json between projects from the same GitHub organization.",
+      "labels": [],
+      "additions": 54871,
+      "deletions": 20730,
+      "files_changed": 15,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "derberg/npm-dependency-manager-for-your-github-org",
+      "pr_number": 15,
+      "pr_title": "feat: handle multiple package.json in single repo",
+      "pr_url": "https://github.com/derberg/npm-dependency-manager-for-your-github-org/pull/15",
+      "pr_body": "### Description\r\n- Currently the search api was returning multiple items for multiple package.json which were being removed upon filtering.\r\n- This PR improves the action by grouping the filepaths into an array and bumping version in each filepath.\r\n- Further information can be found [here](https://github.com/asyncapi/cli/issues/923#issuecomment-1847279095)\r\n\r\n### Issues fixed\r\nFixes #14",
+      "merged_at": "2024-02-21T15:54:25Z",
+      "language": "JavaScript",
+      "repo_stars": 9,
+      "repo_description": "GitHub Action that handles automated update of dependencies in package.json between projects from the same GitHub organization.",
+      "labels": [],
+      "additions": 111,
+      "deletions": 71,
+      "files_changed": 3,
+      "reviewers": [
+        {
+          "login": "derberg",
+          "avatar_url": "https://avatars.githubusercontent.com/u/6995927?u=a6101323e4ae4d8b9f7b1fb2048a5ea2591d84a9&v=4"
+        }
+      ],
+      "merged_by": "derberg",
+      "showcase": true
+    },
+    {
+      "repo": "dscnitrourkela/project-vanilla",
+      "pr_number": 84,
+      "pr_title": "chore: bump version of pnpm action ",
+      "pr_url": "https://github.com/dscnitrourkela/project-vanilla/pull/84",
+      "merged_at": "2024-07-06T08:44:46Z",
+      "language": "JavaScript",
+      "repo_stars": 5,
+      "repo_description": "Site for SRC by AICHE NIT Rourkela, showcasing events, projects, and community initiatives.",
+      "labels": [],
+      "additions": 2,
+      "deletions": 2,
+      "files_changed": 2,
+      "reviewers": [
+        {
+          "login": "anmol5936",
+          "avatar_url": "https://avatars.githubusercontent.com/u/127973342?u=6235847902e8d9a1fe0ca4fdd612e8d418df4d08&v=4"
+        }
+      ],
+      "merged_by": "anmol5936",
+      "showcase": true
+    },
+    {
+      "repo": "dscnitrourkela/project-vanilla",
+      "pr_number": 4,
+      "pr_title": "chore: finish setup",
+      "pr_url": "https://github.com/dscnitrourkela/project-vanilla/pull/4",
+      "merged_at": "2024-06-05T16:07:51Z",
+      "language": "JavaScript",
+      "repo_stars": 5,
+      "repo_description": "Site for SRC by AICHE NIT Rourkela, showcasing events, projects, and community initiatives.",
+      "labels": [],
+      "additions": 2030,
+      "deletions": 2261,
+      "files_changed": 15,
+      "reviewers": [],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-actions-test/asyncapi-github",
+      "pr_number": 16,
+      "pr_title": "ci: test",
+      "pr_url": "https://github.com/asyncapi-actions-test/asyncapi-github/pull/16",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-06-05T12:59:19Z",
+      "language": null,
+      "repo_stars": 0,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [
+        "ready-to-merge"
+      ],
+      "additions": 2,
+      "deletions": 0,
+      "files_changed": 1,
+      "reviewers": [],
+      "merged_by": "ash17290",
+      "showcase": true
+    },
+    {
+      "repo": "asyncapi-actions-test/asyncapi-github",
+      "pr_number": 13,
+      "pr_title": "ci: test rtm and bounty and removal",
+      "pr_url": "https://github.com/asyncapi-actions-test/asyncapi-github/pull/13",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2026-04-08T15:11:57Z",
+      "language": null,
+      "repo_stars": 0,
+      "repo_description": "Location of all reusable community health files",
+      "labels": [],
+      "additions": 0,
+      "deletions": 0,
+      "files_changed": 0,
+      "reviewers": [],
+      "merged_by": "ash17290",
+      "showcase": true
+    },
+    {
+      "repo": "Shurtu-gal/studio",
+      "pr_number": 1,
+      "pr_title": "Merge the studio next and studio",
+      "pr_url": "https://github.com/Shurtu-gal/studio/pull/1",
+      "pr_body": "<!--   Thank you for your contribution. Before you submit the pull request:\r\n1. Follow our contribution guidelines\r\n2. Test your changes and attach their results to the pull request.\r\n3. Update the relevant documentation.\r\n-->\r\n\r\n**Description**\r\n\r\n- ...\r\n- ...\r\n- ...\r\n\r\n**Related issue(s)**\r\n<!-- If you refer to a particular issue, provide its number, otherwise, remove this section.\r\nFor example, `Resolves #123`, `Fixes #43`, or `See also #33`. The `See also #33` option will not automatically close the issue after the PR merge. -->",
+      "merged_at": "2024-09-25T14:49:25Z",
+      "language": "TypeScript",
+      "repo_stars": 1,
+      "repo_description": "Visually design your AsyncAPI files and event-driven architecture.",
+      "labels": [],
+      "additions": 15464,
+      "deletions": 27380,
+      "files_changed": 206,
+      "reviewers": [],
+      "merged_by": "Shurtu-gal",
+      "showcase": true
+    }
+  ]
+}
